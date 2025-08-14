@@ -1,0 +1,146 @@
+:root {
+  --primary-bg: #f5e1a4;
+  --secondary-bg: #fff3d4;
+  --text-color: #5a3e1b;
+  --accent-color: #c19a6b;
+  --button-color: #8b5a2b;
+  --button-hover: #6b3e1b;
+  --card-bg: #f9e6c8;
+  --border-color: #c19a6b;
+  --shadow-color: rgba(0, 0, 0, 0.2);
+}
+
+/* Global Styles */
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-color);
+  font-family: 'Georgia', serif;
+}
+
+/* Container Styles */
+.container {
+  background: var(--secondary-bg);
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 4px 10px var(--shadow-color);
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--accent-color);
+  font-weight: bold;
+}
+
+/* Form Elements */
+.form-control {
+  border: 2px solid var(--border-color);
+  background: #fff8e1;
+  color: var(--text-color);
+}
+
+.form-control:focus {
+  border-color: var(--button-color);
+  box-shadow: 0 0 5px rgba(139, 90, 43, 0.5);
+}
+
+.input-group-text {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--button-color);
+  border: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: var(--button-hover);
+  transform: translateY(-2px);
+}
+
+/* Cards and List Items */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+}
+
+.list-group-item {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 15px;
+  border-radius: 5px;
+}
+
+/* Navigation */
+.navbar {
+  background-color: var(--secondary-bg);
+  box-shadow: 0 2px 4px var(--shadow-color);
+}
+
+.nav-link {
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: var(--button-color);
+}
+
+/* Pagination */
+.pagination .page-link {
+  color: var(--button-color);
+  border: 1px solid var(--border-color);
+}
+
+.pagination .page-item.active .page-link {
+  background-color: var(--button-color);
+  border-color: var(--button-color);
+  color: white;
+}
+
+/* Modal */
+.modal-content {
+  background-color: var(--secondary-bg);
+  border-radius: 10px;
+  border: none;
+}
+
+.modal-header {
+  background-color: var(--accent-color);
+  color: white;
+  border-radius: 10px 10px 0 0;
+}
+
+/* Login Page Specific */
+.login-container {
+  background: rgba(255, 243, 212, 0.9);
+  border-radius: 10px;
+  box-shadow: 0px 5px 15px var(--shadow-color);
+}
+
+/* Admin Specific */
+.admin-sidebar {
+  background-color: var(--button-color);
+}
+
+.admin-sidebar .nav-link {
+  color: white;
+}
+
+.admin-sidebar .nav-link:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+.admin-sidebar .nav-link.active {
+  background-color: var(--button-hover);
+}
+
+.admin-table thead {
+  background-color: var(--accent-color);
+  color: white;
+} 
